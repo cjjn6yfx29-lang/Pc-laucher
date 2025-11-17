@@ -1,0 +1,94 @@
+
+/* Minimal utility CSS (dark theme) to replace Tailwind CDN for offline use.
+   Covers common classes used in the project */
+:root {
+  --bg-900: #0b1220;
+  --bg-800: #111827;
+  --bg-700: #1f2937;
+  --bg-600: #374151;
+  --bg-blue-500: #3b82f6;
+  --bg-orange-500: #f97316;
+  --bg-emerald-500: #10b981;
+  --text-white: #ffffff;
+  --text-gray-400: #9ca3af;
+  --text-gray-300: #d1d5db;
+}
+
+/* Layout helpers */
+.flex { display: flex; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.flex-grow { flex-grow: 1; }
+.space-x-4 > * + * { margin-left: 1rem; }
+.space-x-3 > * + * { margin-left: 0.75rem; }
+.space-x-2 > * + * { margin-left: 0.5rem; }
+
+/* Padding & margin (common sizes used) */
+.p-0 { padding: 0; }
+.p-1 { padding: .25rem; }
+.p-2 { padding: .5rem; }
+.p-3 { padding: .75rem; }
+.p-4 { padding: 1rem; }
+.p-6 { padding: 1.5rem; }
+.m-2 { margin: .5rem; }
+.m-4 { margin: 1rem; }
+
+/* Text */
+.text-white { color: var(--text-white); }
+.text-gray-400 { color: var(--text-gray-400); }
+.text-gray-300 { color: var(--text-gray-300); }
+.text-sm { font-size: .875rem; }
+.text-xs { font-size: .75rem; }
+.font-medium { font-weight: 500; }
+.font-bold { font-weight: 700; }
+
+/* Backgrounds */
+.bg-gray-900 { background-color: var(--bg-900); }
+.bg-gray-800 { background-color: var(--bg-800); }
+.bg-gray-700 { background-color: var(--bg-700); }
+.bg-gray-600 { background-color: var(--bg-600); }
+.bg-blue-500 { background-color: var(--bg-blue-500); }
+.bg-orange-500 { background-color: var(--bg-orange-500); }
+.bg-emerald-500 { background-color: var(--bg-emerald-500); }
+.bg-black-50 { background-color: rgba(0,0,0,0.5); }
+
+/* Utility */
+.hidden { display: none !important; }
+.block { display: block; }
+.truncate { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rounded { border-radius: .375rem; }
+.rounded-lg { border-radius: .5rem; }
+.rounded-full { border-radius: 9999px; }
+.rounded-t-lg { border-top-left-radius: .5rem; border-top-right-radius: .5rem; }
+.text-shadow-sm { text-shadow: 1px 1px 2px rgba(0,0,0,0.6); }
+
+/* Positioning */
+.absolute { position: absolute; }
+.relative { position: relative; }
+.fixed { position: fixed; }
+.top-4 { top: 1rem; }
+.right-4 { right: 1rem; }
+.left-0 { left: 0; }
+.bottom-0 { bottom: 0; }
+.z-\[5000\] { z-index: 5000; } /* literal bracket class present in HTML; we escape for safety */
+
+/* Grid */
+.grid { display: grid; }
+.grid-cols-12 { grid-template-columns: repeat(12, 1fr); }
+.gap-2 { gap: .5rem; }
+
+/* Misc */
+select-none { user-select: none; }
+.overflow-auto { overflow: auto; }
+.object-contain { object-fit: contain; }
+.max-w-full { max-width: 100%; }
+.h-32 { height: 8rem; }
+.h-full { height: 100%; }
+.w-full { width: 100%; }
+
+/* Small responsive tweaks */
+@media (max-width: 640px) {
+  .sm\:block { display: block; }
+  .sm\:inline { display: inline; }
+}
+/* End of minimal utilities */
